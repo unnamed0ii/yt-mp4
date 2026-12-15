@@ -54,12 +54,6 @@ A simple Windows desktop app that gives [yt-dlp](https://github.com/yt-dlp/yt-dl
 - **Download fails on a particular site:** update `yt-dlp.exe`.
 - **Antivirus or SmartScreen warning:** this is common for apps built with PyInstaller. Build it yourself from the source here if you want to be sure.
 
-## Legal
-
-This tool does not host or distribute any content. You are responsible for how you use it. Only download content you have the right to download, and follow copyright law and each site's terms of service.
-
-yt-dlp is released under the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE). FFmpeg has its own license; see [ffmpeg.org](https://ffmpeg.org/legal.html).
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
