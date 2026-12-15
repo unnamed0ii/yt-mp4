@@ -62,4 +62,6 @@ yt-dlp is released under the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/m
 
 ## License
 
-Add your license here (for example, MIT) and include a `LICENSE` file.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+This license covers only the code in this repository. yt-dlp and FFmpeg are separate projects with their own licenses.
