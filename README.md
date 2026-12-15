@@ -1,4 +1,4 @@
-# YT-DLP Downloader
+# yt-mp4
 
 A simple Windows desktop app that gives [yt-dlp](https://github.com/yt-dlp/yt-dlp) a graphical interface. Paste a link, pick a folder, name the file, and click download.
 
